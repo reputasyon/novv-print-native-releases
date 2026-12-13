@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
-    <title>novv print (yeni) — Mac</title>
+    <title>novv print — Mac</title>
     <item>
-      <title>0.5.2</title>
-      <pubDate>Tue, 10 Nov 2026 10:49:33 +0000</pubDate>
-      <sparkle:version>502</sparkle:version>
-      <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+      <title>0.5.3</title>
+      <pubDate>Sun, 13 Dec 2026 19:20:42 +0000</pubDate>
+      <sparkle:version>503</sparkle:version>
+      <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/reputasyon/novv-print-native-releases/releases/download/mac-v0.5.2/novv-print-mac-0.5.2.zip" type="application/octet-stream" sparkle:edSignature="DrsEmV1lVF4jD7h/OpicJbOK+obeHexJgg7k/PEsu1kCsXDLdRaik4Dc2i/kWghpBeL8hsf8TXt31w8o/RKiCA==" length="44673318" />
+      <enclosure url="https://github.com/reputasyon/novv-print-native-releases/releases/download/mac-v0.5.3/novv-print-mac-0.5.3.zip" type="application/octet-stream" sparkle:edSignature="dFvj+fGL1xaVFiTXEgUaawVB7iHK9JL4hDPGHvhuhaZrGtutDkzUP21ZtGvSJdE+wbVhZrUCAarrYAB/ULGOBQ==" length="45690874" />
     </item>
   </channel>
 </rss>
